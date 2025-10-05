@@ -3,6 +3,6 @@
 __A remote control for Bluetooth-enabled bricks__
 
 <p><a href="https://toddheasley.com/hubby"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://toddheasley.com/hubby/hubby-app-alt-dark.png">
-  <img src="https://toddheasley.com/hubby/hubby-app-alt.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://toddheasley.com/hubby/hubby-ipad-dark.png">
+  <img src="https://toddheasley.com/hubby/hubby-ipad.png">
 </picture></a></p>
